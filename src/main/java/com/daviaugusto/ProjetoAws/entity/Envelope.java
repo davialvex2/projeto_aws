@@ -1,6 +1,6 @@
 package com.daviaugusto.ProjetoAws.entity;
 
-import com.daviaugusto.ProjetoAws.EventType;
+import com.daviaugusto.ProjetoAws.enums.EventType;
 
 public class Envelope {
 

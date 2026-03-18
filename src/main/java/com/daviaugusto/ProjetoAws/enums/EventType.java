@@ -1,4 +1,4 @@
-package com.daviaugusto.ProjetoAws;
+package com.daviaugusto.ProjetoAws.enums;
 
 public enum EventType {
     PRODUCT_CREATED,
